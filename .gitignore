@@ -1,0 +1,8 @@
+*.exe
+*.o
+
+cpu8
+test_cpu
+test_cpu_sanitized
+
+.vscode/
